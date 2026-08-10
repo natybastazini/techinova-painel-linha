@@ -7,5 +7,4 @@ Painel web que mostra a leitura dos sensores da linha 3 da fabrica.
 Abra o arquivo `index.html` no navegador. Nao precisa de servidor web.
 
 ## Identificacao
-
-<!-- Escreva aqui seu nome completo e sua matricula -->
+Natália Bastazini Durães dos Santos 26128470
