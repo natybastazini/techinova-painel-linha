@@ -28,5 +28,11 @@
     "descricao": "Vibracao do eixo principal",
     "valor": 68.0,
     "unidade": "F"
+  },
+  {
+    "codigo": "S-470",
+    "descricao": "Sensor solicitado pelo professor",
+    "valor": 99.0,
+    "unidade": "F"
   }
 ]
