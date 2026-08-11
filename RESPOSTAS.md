@@ -1,6 +1,6 @@
 # Respostas do LAB 01
 
-Nome:
+Nome: 
 Matricula:
 Dupla (M2 em diante):
 
@@ -9,16 +9,19 @@ Dupla (M2 em diante):
 ## M2 - Quem quebrou o painel
 
 **Hash curto do commit que introduziu o erro:**
+01ef93b
 
 **Autor:**
+Tarcisio Melo
 
 **Data:**
+15 de junho de junho
 
 **Linha alterada (antes e depois):**
 
 ```
-antes:
-depois:
+antes: return (leitura - 32) * 5 / 9;
+depois: return leitura * 9 / 5 + 32;
 ```
 
 ---
