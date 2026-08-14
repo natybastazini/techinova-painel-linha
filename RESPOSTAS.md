@@ -29,9 +29,10 @@ depois: return leitura * 9 / 5 + 32;
 ## M3 - O segredo vazado
 
 **O que voce esperava ver no `git status` e o que apareceu:**
+Esperava que o arquivo deixasse de aparecer, porém ele continuou na lista de rastreados.
 
-**Depois do push, alguem que clonar o repositorio ainda consegue ler a chave?
-Responda em duas linhas, explicando o motivo:**
+**Depois do push, alguem que clonar o repositorio ainda consegue ler a chave? Responda em duas linhas, explicando o motivo:**
+Sim, ainda é possível ler a chave ao clonar o repositório, pois o Git baixa todo o histórico de commits, não apenas o estado atual. Então basta acessar o commit anterior à remoção para ver o arquivo com a chave ainda intacta.
 
 ---
 
