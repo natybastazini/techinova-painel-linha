@@ -40,12 +40,12 @@ Sim, ainda é possível ler a chave ao clonar o repositório, pois o Git baixa t
 
 **O que significavam os marcadores que apareceram dentro do arquivo:**
 
-- `<<<<<<<` :
-- `=======` :
-- `>>>>>>>` :
+- `<<<<<<<` : marca o início do trecho conflitante e mostra a versão que já estava na branch atual (HEAD), no caso, a `main`, que já tinha recebido o merge da `painel-a`.
+- `=======` : : é o divisor entre as duas versões em conflito — tudo antes dele é o lado de HEAD, tudo depois é o lado da branch que está sendo mesclada.
+- `>>>>>>>` : marca o fim do trecho conflitante e mostra de qual branch veio a segunda versão, no caso a `painel-b`.
 
 **Qual pedaco veio de quem, e qual titulo voces decidiram manter:**
-
+O trecho acima do `=======` (HEAD) veio da branch `painel-a`, com o título "Painel da Linha 3 - Pessoa A editando o Título". O trecho abaixo veio da branch `painel-b`, com o título "Painel da Linha 3 - Pessoa B editando o Título". Decidi manter o título "Painel da Linha 3 - Conflito resolvido", combinando as duas versões e deixando explícito que o conflito foi tratado manualmente.
 ---
 
 ## Casa - Incidente na linha 3
