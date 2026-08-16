@@ -51,7 +51,10 @@ O trecho acima do `=======` (HEAD) veio da branch `painel-a`, com o título "Pai
 ## Casa - Incidente na linha 3
 
 **Hash do commit que quebrou o painel:**
+47ce44b
 
 **Hash do commit de revert:**
+bfead71
 
 **Por que `git revert` e nao `git reset` neste caso:**
+Porque o `git revert` cria um novo commit que desfaz as mudanças problemáticas, preservando todo o histórico — importante porque o painel já está em produção e o commit já pode ter sido publicado ou puxado por outra pessoa. O `git reset` reescreveria o histórico (apagando o commit), o que é arriscado em uma branch compartilhada: pode causar divergência entre o repositório local e o remoto, ou até perda de rastreabilidade do que quebrou o painel.
