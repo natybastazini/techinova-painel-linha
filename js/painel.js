@@ -3,13 +3,17 @@ const LISTA_ALERTAS = document.querySelector("#lista-alertas");
 const LIMITE_CRITICO = 80;
 
 async function carregarSensores() {
-  const resposta = await fetch("dados/sensores.json");
-  const sensores = await resposta.json();
-  sensores.forEach(desenharLinha);
+  try {
+    const resposta = await fetch("dados/sensores.json");
+    const sensores = await resposta.json();
+    sensores.forEach(desenharLinha);
+  } catch (erro) {
+    console.error("Erro ao carregar sensores:", erro);
+  }
 }
 
-function converterTemperatura(leitura) {
-  return (leitura * 9) / 5 + 32;
+function converterParaCelsius(leitura) {
+  return leitura;
 }
 
 function verificarAlerta(sensor, celsius) {
@@ -25,7 +29,7 @@ function criarAlerta(sensor, celsius) {
 }
 
 function desenharLinha(sensor) {
-  const celsius = converterTemperatura(sensor.valor).toFixed(1);
+  const celsius = converterParaCelsius(sensor.valor);
   verificarAlerta(sensor, celsius);
   const tr = document.createElement("tr");
   tr.innerHTML =
@@ -36,7 +40,7 @@ function desenharLinha(sensor) {
     sensor.descricao +
     "</td>" +
     "<td>" +
-    celsius +
+    celsius.toFixed(1) +
     " C</td>" +
     "<td>ok</td>";
   TABELA.appendChild(tr);
